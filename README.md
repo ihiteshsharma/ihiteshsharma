@@ -149,7 +149,7 @@ Read my articles at:
 | **LinkedIn** | [linkedin.com/in/hiteshsharma-v2](https://www.linkedin.com/in/hiteshsharma-v2/) |
 | **Twitter / X** | [twitter.com/ihiteshsharma](https://twitter.com/ihiteshsharma) |
 | **Email** | [hitesh9sharma@gmail.com](mailto:hitesh9sharma@gmail.com) |
-| **Professional Resume** | [View Resume](https://drive.google.com/file/d/1atHCm47tes0AML4a--4VzyzWHTKwVqRa/view?usp=sharing) |
+| **Professional Resume** | [View Resume](https://drive.google.com/file/d/1UfeU9kmW6eXQJxrg8PnjvmankvXO1uDf/view?usp=sharing) |
 
 ---
 
