@@ -1,6 +1,6 @@
 # Hi, I'm Hitesh Sharma
 
-### Staff / Principal level Software Engineer — AI Platforms, Backend & Distributed Systems
+### Staff level Software Engineer — AI Platforms, Backend & Distributed Systems
 
 I am a software engineer with **9+ years of experience** designing and building production AI platforms, distributed backend systems, search infrastructure, and reusable engineering foundations.
 
